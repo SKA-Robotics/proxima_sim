@@ -1,0 +1,160 @@
+newmtl granite0
+Ka 0.722 0.573 0.541
+Kd 0.722 0.573 0.541
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd granite.png
+
+newmtl granite1
+Ka 0.627 0.549 0.533
+Kd 0.627 0.549 0.533
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd granite.png
+
+newmtl granite2
+Ka 0.769 0.627 0.573
+Kd 0.769 0.627 0.573
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd granite.png
+
+newmtl granite3
+Ka 0.549 0.502 0.494
+Kd 0.549 0.502 0.494
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd granite.png
+
+newmtl shard0
+Ka 0.690 0.635 0.533
+Kd 0.690 0.635 0.533
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd shard.png
+
+newmtl shard1
+Ka 0.627 0.573 0.471
+Kd 0.627 0.573 0.471
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd shard.png
+
+newmtl shard2
+Ka 0.588 0.557 0.518
+Kd 0.588 0.557 0.518
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd shard.png
+
+newmtl shard3
+Ka 0.722 0.667 0.573
+Kd 0.722 0.667 0.573
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd shard.png
+
+newmtl slab0
+Ka 0.595 0.505 0.433
+Kd 0.595 0.505 0.433
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab1
+Ka 0.505 0.460 0.433
+Kd 0.505 0.460 0.433
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab2
+Ka 0.676 0.577 0.478
+Kd 0.676 0.577 0.478
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab3
+Ka 0.442 0.406 0.388
+Kd 0.442 0.406 0.388
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab4
+Ka 0.631 0.595 0.559
+Kd 0.631 0.595 0.559
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab5
+Ka 0.658 0.532 0.433
+Kd 0.658 0.532 0.433
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab6
+Ka 0.397 0.379 0.370
+Kd 0.397 0.379 0.370
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab7
+Ka 0.559 0.496 0.442
+Kd 0.559 0.496 0.442
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab8
+Ka 0.758 0.676 0.577
+Kd 0.758 0.676 0.577
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl slab9
+Ka 0.523 0.505 0.496
+Kd 0.523 0.505 0.496
+Ks 0.03 0.03 0.03
+Ns 5
+illum 1
+map_Kd slab_gray.jpg
+
+newmtl rock_grey
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.04 0.04 0.04
+Ns 8
+illum 1
+map_Kd namaqualand_stones_01_diff.jpg
+
+newmtl rock_pink
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.04 0.04 0.04
+Ns 8
+illum 1
+map_Kd stone_01_diff.jpg
+
