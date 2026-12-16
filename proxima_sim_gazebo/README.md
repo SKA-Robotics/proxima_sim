@@ -42,6 +42,7 @@ shards (and the gravel texture on the ERC yards).
 | `world` | `empty` | World name or path to an SDF file |
 | `headless` | `false` | Run the Gazebo server without the GUI |
 | `manipulator` | `none` | Manipulator variant: `none` or `6DOF` |
+| `spawn_robot` | `true` | Spawn the rover (robot_state_publisher, model, controllers); `false` starts only the world |
 | `x`, `y`, `z`, `yaw` | `0.0`, `0.0`, `0.05`, `0.0` | Spawn pose of the rover |
 
 Example:
